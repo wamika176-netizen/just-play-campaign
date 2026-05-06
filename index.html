@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Just Play - Nike Campaign</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --ink: #0a0a0a;
+    --muted: rgba(0,0,0,0.45);
+    --line:rgba(0,0,0,0.08);
+    --soft: #f5f2eb;
+    --accent: #ff6a13;
+}
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(255,106,19,0.09), transparent 22%),
+    linear-gradient(180deg, #fff 0%, #fbfaf7 100%);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+.page { display: none; min-height: 100vh; }
+.page.active { display: block; }
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 48px;
+  background: rgba(255,255,255,0.9);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+
+.nav-links a {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: rgba(0,0,0,0.4);
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+<div id="page-home" class="page active"
+ <section class="hero1">
+   <div class="hero-bg" id="heroBg"></dv>
+    <div class="hero1-overlay"></div>
+    <div class="hero1-content">
+      <p class="eyebrow reveal">Nike Presents</p>
+      <div class="title-solid reveal">PLAY.</div>
+      <p class="hero1-sub reveal">A campaign built around movement, spontaneity, and the idea that play is not something we outgrow. We just forget to make room for it.</p>
+      <p class="scroll-hint reveal">Scroll to rediscover</p>
+      <div class="scroll-line reveal"></div>
+    </div>
+  </section>
+</div>
+<nav>
+  <div class="logo" aria-label="Nike">
+    <img src="YOUR_LOGO_URL" alt="Nike Logo" />
+  </div>
+  <div class="nav-links">
+    <a onclick="showPage('home')" class="active" data-page="home">Home</a>
+    <a onclick="showPage('dop')" data-page="dop">International Day of Play</a>
+    <a onclick="showPage('shop')" data-page="shop">Shop</a>
+  </div>
+  .hero1 {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  background: linear-gradient(150deg, #0d0d0d 0%, #161616 55%, #1f1a15 100%);
+}
+
+.hero1::after {
+  content: '';
+  position: absolute;
+  right: -12vw; bottom: -8vh;
+  width: 42vw; height: 42vw;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,106,19,0.34), transparent 65%);
+  filter: blur(12px);
+}
+</nav>
+.title-outline {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(80px, 18vw, 220px);
+  line-height: 0.9;
+  color: transparent;
+  -webkit-text-stroke: 2px white;
+}
+
+.title-solid {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(80px, 18vw, 220px);
+  line-height: 0.9;
+  color: white;
+  margin-top: -10px;
+}
+</style>
+<section class="scroll-transition">
+  <div class="transition-inner reveal">
+    <p>When did you last play?</p>
+    <span class="transition-scroll-hint">Scroll to discover why</span>
+    <div class="transition-scroll-line"></div>
+  </div>
+</section>
+.scroll-transition {
+  min-height: 48vh;
+  background: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+}
+
+.scroll-transition p {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(22px, 5vw, 60px);
+  color: rgba(255,255,255,0.9);
+  text-align: center;
+}
+
+<section class="hero2">
+  <div class="hero2-bg"></div>
+  <div class="hero2-overlay"></div>
+  <div class="hero2-content">
+    <p class="hero2-eyebrow reveal">The Campaign</p>
+    <div class="hero2-title reveal">PLAY IS NOT <span>CHILDISH.</span></div>
+    <p class="hero2-body reveal">It's essential. Adults who play live lighter,
+    think sharper, and reconnect with the side of life that feels fully human.</p>
+  </div>
+</section>
+.hero2-bg {
+  position: absolute; inset: 0;
+  background: url('https://images.unsplash.com/photo-1551958219-acbc595d6f3b?w=1800&q=85') center/cover;
+  opacity: 0.45;
+}
+.hero2-content {
+  align-items: flex-end;
+  text-align: right;
+  padding: 0 80px;
+}
+<section class="cta-section">
+  <p class="cta-eyebrow reveal">June 11 · International Day of Play</p>
+  <h2 class="cta-title reveal">YOUR MOVE.</h2>
+  <p class="cta-body reveal">Discover why play matters more than ever...</p>
+  <button class="btn reveal" onclick="showPage('dop')">Learn More</button>
+</section>
+.btn {
+  background: var(--ink);
+  color: white;
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  padding: 16px 48px;
+  border: 2px solid var(--ink);
+  cursor: pointer;
+  transition: background 0.25s, color 0.25s, transform 0.25s;
+}
+.btn:hover {
+  background: transparent;
+  color: var(--ink);
+  transform: translateY(-2px);
+}
+function showPage(page) {
+  // Hide all pages
+  document.querySelectorAll('.page').forEach((p) => p.classList.remove('active'));
+
+  // Remove active state from all nav links
+  document.querySelectorAll('.nav-links a').forEach((a) => a.classList.remove('active'));
+
+  // Show the selected page
+  document.getElementById('page-' + page).classList.add('active');
+
+  // Highlight the correct nav link
+  document.querySelector(`[data-page="${page}"]`).classList.add('active');
+
+  // Scroll to top
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+
+  // Build chart if navigating to DOP page
+  if (page === 'dop') setTimeout(buildChart, 100);
+
+  // Render shop if navigating to shop page
+  if (page === 'shop') renderShop(getActiveCategory());
+
+  requestAnimationFrame(revealVisibleSections);
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+function revealVisibleSections() {
+  const items = document.querySelectorAll('.reveal');
+  items.forEach((item) => {
+    const rect = item.getBoundingClientRect();
+    if (rect.top < window.innerHeight - 60) {
+      item.classList.add('visible');
+    }
+  });
+}
+
+window.addEventListener('scroll', revealVisibleSections);
+
+window.addEventListener('scroll', () => {
+  const heroContent = document.querySelector('.hero1-content');
+  if (heroContent) {
+    const shrink = Math.min(window.scrollY / (window.innerHeight * 0.9), 1);
+    const scale = 1 - (shrink * 0.18);
+    const y = shrink * -48;
+    const opacity = 1 - (shrink * 0.35);
+    heroContent.style.transform = `translateY(${y}px) scale(${scale})`;
+    heroContent.style.opacity = opacity;
+  }
+});
+
+<div id="page-dop" class="page">
+  <section class="dop-heading">
+    <p class="dop-eyebrow reveal">June 11</p>
+    <h1 class="dop-title reveal">INTERNATIONAL <span>DAY OF PLAY</span></h1>
+  </section>
+
+  <div class="dop-info">
+    <p class="reveal">International Day of Play is a reminder that play
+    is not just for children...</p>
+  </div>
+</div>
+
+function buildChart() {
+  if (chartInstance) {
+    chartInstance.destroy();
+    chartInstance = null;
+  }
+
+  const ctx = document.getElementById('playChart');
+  if (!ctx) return;
+
+  chartInstance = new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: ['Stress Levels', 'Life Satisfaction', 'Creativity', 'Social Wellbeing'],
+      datasets: [
+        {
+          label: 'Plays regularly',
+          data: [30, 75, 68, 72],
+          backgroundColor: '#0a0a0a',
+          borderRadius: 8,
+          barPercentage: 0.45
+        },
+        {
+          label: "Doesn't play",
+          data: [70, 45, 38, 48],
+          backgroundColor: '#d4d4d4',
+          borderRadius: 8,
+          barPercentage: 0.45
+        }
+      ]
+    }
+  });
+}
+
+</style>
+</head>
+<body>
+
+</body>
+</html>
